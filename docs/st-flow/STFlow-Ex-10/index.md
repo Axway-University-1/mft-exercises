@@ -7,9 +7,9 @@ title: SecureTransport File Flows
 # SecureTransport File Flows
 
 
-| ST Update | May 2026 |
+| ST Update | October 2026 |
 | ---- | ---- |
-| Exercise Update | October 2026 |
+| Exercise Update | November 2026 |
 
 
 ---
